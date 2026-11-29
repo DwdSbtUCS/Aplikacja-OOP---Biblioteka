@@ -1,7 +1,7 @@
 # Dawid Sobota 78618
 # Biblioteka
 
-Konsolowa biblioteka w Pythonie z katalogiem 3 000 fikcyjnych książek. Dawid może przeglądać katalog, wypożyczać i zwracać książki oraz sprawdzać swoje wypożyczenia. Stan wypożyczeń jest zapisywany w `ksiazki.json`.
+Konsolowa biblioteka w Pythonie z katalogiem 3 000 fikcyjnych książek. Użytkownik (Dawid) może przeglądać katalog, wypożyczać i zwracać książki oraz sprawdzać swoje wypożyczenia. Stan wypożyczeń jest zapisywany w `ksiazki.json`.
 
 Dane przykładowe wygenerowano za pomocą JSON Generatora. Adres www: [https://json-generator.com/]
 
